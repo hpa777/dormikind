@@ -1,5 +1,16 @@
 {
     "pagetitle": "Где купить",
     "breadcrumbs": ["Где купить"],
-    "buy": ["/images/buy-img-1.png", "/images/buy-img-2.png", "/images/buy-img-3.png", "/images/buy-img-4.png", "/images/buy-img-5.png"]
+    "buy": [
+        { "image": "/images/buy-img-1.png", "name": "Аптека.ру" },
+        { "image": "/images/buy-img-2.png", "name": "Ригла" },
+        { "image": "/images/buy-img-3.png", "name": "Eapteka" },
+        { "image": "/images/buy-img-4.png", "name": "Неофарм" },
+        { "image": "/images/buy-img-5.png", "name": "Горздрав" },
+        { "image": "/images/buy-img-6.svg", "name": "Планета Здоровья" },
+        { "image": "/images/buy-img-7.svg", "name": "36,6" },
+        { "image": "/images/buy-img-8.svg", "name": "Алоэ" },
+        { "image": "/images/buy-img-9.svg", "name": "АСНА" },
+        { "image": "/images/buy-img-10.svg", "name": "Вита" }
+    ]
 }
